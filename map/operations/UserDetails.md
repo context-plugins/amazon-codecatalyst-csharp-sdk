@@ -12,6 +12,7 @@ Accessor: `client.UserDetails` · Source: `src/AmazonCodecatalyst/Api/UserDetail
 - **Signature**: `GetUserDetails(GetUserDetailsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `id` ← `Id`, `userName` ← `UserName`
 - **Returns**: `GetUserDetailsResponse`
+- **Result**: `Task<ApiResult<GetUserDetailsResponse, GetUserDetailsError>> GetUserDetailsAsResult(GetUserDetailsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetUserDetailsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -59,6 +59,37 @@ public sealed class Session
             cancellationToken);
 
     /// <summary>
+    /// List Dev Environment Sessions
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListDevEnvironmentSessionsResponse"/> of <see cref="ListDevEnvironmentSessionsError"/> instance.</returns>
+    /// <remarks>
+    /// Retrieves a list of active sessions for a Dev Environment in a project.
+    /// </remarks>
+    public Task<ApiResult<ListDevEnvironmentSessionsResponse, ListDevEnvironmentSessionsError>> ListDevEnvironmentSessionsAsResult(ListDevEnvironmentSessionsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default(
+                "/v1/spaces/{spaceName}/projects/{projectName}/devEnvironments/{devEnvironmentId}/sessions"),
+            [
+                new TemplateParam("spaceName", request.SpaceName),
+                new TemplateParam("projectName", request.ProjectName),
+                new TemplateParam("devEnvironmentId", request.DevEnvironmentId),
+            ],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<ListDevEnvironmentSessionsResponse>(),
+            ListDevEnvironmentSessionsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Start Dev Environment Session
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -73,6 +104,36 @@ public sealed class Session
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/v1/spaces/{spaceName}/projects/{projectName}/devEnvironments/{id}/session"),
+            [
+                new TemplateParam("spaceName", request.SpaceName),
+                new TemplateParam("projectName", request.ProjectName),
+                new TemplateParam("id", request.Id),
+            ],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Put,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<StartDevEnvironmentSessionResponse>(),
+            StartDevEnvironmentSessionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Start Dev Environment Session
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="StartDevEnvironmentSessionResponse"/> of <see cref="StartDevEnvironmentSessionError"/> instance.</returns>
+    /// <remarks>
+    /// Starts a session for a specified Dev Environment.
+    /// </remarks>
+    public Task<ApiResult<StartDevEnvironmentSessionResponse, StartDevEnvironmentSessionError>> StartDevEnvironmentSessionAsResult(StartDevEnvironmentSessionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/v1/spaces/{spaceName}/projects/{projectName}/devEnvironments/{id}/session"),
             [
                 new TemplateParam("spaceName", request.SpaceName),
@@ -122,6 +183,37 @@ public sealed class Session
             cancellationToken);
 
     /// <summary>
+    /// Stop Dev Environment Session
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="StopDevEnvironmentSessionResponse"/> of <see cref="StopDevEnvironmentSessionError"/> instance.</returns>
+    /// <remarks>
+    /// Stops a session for a specified Dev Environment.
+    /// </remarks>
+    public Task<ApiResult<StopDevEnvironmentSessionResponse, StopDevEnvironmentSessionError>> StopDevEnvironmentSessionAsResult(StopDevEnvironmentSessionRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/v1/spaces/{spaceName}/projects/{projectName}/devEnvironments/{id}/session/{sessionId}"),
+            [
+                new TemplateParam("spaceName", request.SpaceName),
+                new TemplateParam("projectName", request.ProjectName),
+                new TemplateParam("id", request.Id),
+                new TemplateParam("sessionId", request.SessionId),
+            ],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<StopDevEnvironmentSessionResponse>(),
+            StopDevEnvironmentSessionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Verify Session
     /// </summary>
     /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
@@ -134,6 +226,30 @@ public sealed class Session
     public Task<VerifySessionResponse> VerifySession(RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/session"),
+            [],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<VerifySessionResponse>(),
+            VerifySessionError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Verify Session
+    /// </summary>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="VerifySessionResponse"/> of <see cref="VerifySessionError"/> instance.</returns>
+    /// <remarks>
+    /// Verifies whether the calling user has a valid Amazon CodeCatalyst login and session. If successful, this returns the ID of the user in Amazon CodeCatalyst.
+    /// </remarks>
+    public Task<ApiResult<VerifySessionResponse, VerifySessionError>> VerifySessionAsResult(RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/session"),
             [],
             [],

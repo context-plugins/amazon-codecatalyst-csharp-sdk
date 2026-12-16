@@ -12,6 +12,7 @@ Accessor: `client.Session` · Source: `src/AmazonCodecatalyst/Api/Session.cs` ·
 - **Signature**: `ListDevEnvironmentSessions(ListDevEnvironmentSessionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `DevEnvironmentId`
 - **Returns**: `ListDevEnvironmentSessionsResponse`
+- **Result**: `Task<ApiResult<ListDevEnvironmentSessionsResponse, ListDevEnvironmentSessionsError>> ListDevEnvironmentSessionsAsResult(ListDevEnvironmentSessionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListDevEnvironmentSessionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.Session` · Source: `src/AmazonCodecatalyst/Api/Session.cs` ·
 - **Signature**: `StartDevEnvironmentSession(StartDevEnvironmentSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`
 - **Returns**: `StartDevEnvironmentSessionResponse`
+- **Result**: `Task<ApiResult<StartDevEnvironmentSessionResponse, StartDevEnvironmentSessionError>> StartDevEnvironmentSessionAsResult(StartDevEnvironmentSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartDevEnvironmentSessionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -56,6 +58,7 @@ Accessor: `client.Session` · Source: `src/AmazonCodecatalyst/Api/Session.cs` ·
 - **Signature**: `StopDevEnvironmentSession(StopDevEnvironmentSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`, `SessionId`
 - **Returns**: `StopDevEnvironmentSessionResponse`
+- **Result**: `Task<ApiResult<StopDevEnvironmentSessionResponse, StopDevEnvironmentSessionError>> StopDevEnvironmentSessionAsResult(StopDevEnvironmentSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StopDevEnvironmentSessionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -76,6 +79,7 @@ Accessor: `client.Session` · Source: `src/AmazonCodecatalyst/Api/Session.cs` ·
 - **Auth**: `options.Sigv4`
 - **Signature**: `VerifySession(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `VerifySessionResponse`
+- **Result**: `Task<ApiResult<VerifySessionResponse, VerifySessionError>> VerifySessionAsResult(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<VerifySessionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -51,4 +51,30 @@ public sealed class UserDetails
             _auth.Sigv4,
             requestOptions,
             cancellationToken);
+
+    /// <summary>
+    /// Get User Details
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetUserDetailsResponse"/> of <see cref="GetUserDetailsError"/> instance.</returns>
+    /// <remarks>
+    /// Returns information about a user.
+    /// </remarks>
+    public Task<ApiResult<GetUserDetailsResponse, GetUserDetailsError>> GetUserDetailsAsResult(GetUserDetailsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/userDetails"),
+            [],
+            [new Param("id", request.Id), new Param("userName", request.UserName)],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetUserDetailsResponse>(),
+            GetUserDetailsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
 }

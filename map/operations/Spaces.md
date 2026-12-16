@@ -12,6 +12,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `CreateDevEnvironment2(CreateDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`
 - **Returns**: `CreateDevEnvironmentResponse`
+- **Result**: `Task<ApiResult<CreateDevEnvironmentResponse, CreateDevEnvironment2Error>> CreateDevEnvironment2AsResult(CreateDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateDevEnvironment2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -34,6 +35,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `CreateProject(CreateProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`
 - **Returns**: `CreateProjectResponse`
+- **Result**: `Task<ApiResult<CreateProjectResponse, CreateProjectError>> CreateProjectAsResult(CreateProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateProjectError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -56,6 +58,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `CreateSourceRepository(CreateSourceRepositoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Name`
 - **Returns**: `CreateSourceRepositoryResponse`
+- **Result**: `Task<ApiResult<CreateSourceRepositoryResponse, CreateSourceRepositoryError>> CreateSourceRepositoryAsResult(CreateSourceRepositoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateSourceRepositoryError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -78,6 +81,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `CreateSourceRepositoryBranch(CreateSourceRepositoryBranchRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `SourceRepositoryName`, `Name`
 - **Returns**: `CreateSourceRepositoryBranchResponse`
+- **Result**: `Task<ApiResult<CreateSourceRepositoryBranchResponse, CreateSourceRepositoryBranchError>> CreateSourceRepositoryBranchAsResult(CreateSourceRepositoryBranchRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateSourceRepositoryBranchError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -100,6 +104,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `DeleteDevEnvironment2(DeleteDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`
 - **Returns**: `DeleteDevEnvironmentResponse`
+- **Result**: `Task<ApiResult<DeleteDevEnvironmentResponse, DeleteDevEnvironment2Error>> DeleteDevEnvironment2AsResult(DeleteDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteDevEnvironment2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -121,6 +126,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `DeleteProject(DeleteProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `Name`
 - **Returns**: `DeleteProjectResponse`
+- **Result**: `Task<ApiResult<DeleteProjectResponse, DeleteProjectError>> DeleteProjectAsResult(DeleteProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteProjectError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -142,6 +148,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `DeleteSourceRepository(DeleteSourceRepositoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Name`
 - **Returns**: `DeleteSourceRepositoryResponse`
+- **Result**: `Task<ApiResult<DeleteSourceRepositoryResponse, DeleteSourceRepositoryError>> DeleteSourceRepositoryAsResult(DeleteSourceRepositoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteSourceRepositoryError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -163,6 +170,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `DeleteSpace(DeleteSpaceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Name`
 - **Returns**: `DeleteSpaceResponse`
+- **Result**: `Task<ApiResult<DeleteSpaceResponse, DeleteSpaceError>> DeleteSpaceAsResult(DeleteSpaceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteSpaceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -184,6 +192,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `GetDevEnvironment2(GetDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`
 - **Returns**: `GetDevEnvironmentResponse`
+- **Result**: `Task<ApiResult<GetDevEnvironmentResponse, GetDevEnvironment2Error>> GetDevEnvironment2AsResult(GetDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetDevEnvironment2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -205,6 +214,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `GetProject(GetProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `Name`
 - **Returns**: `GetProjectResponse`
+- **Result**: `Task<ApiResult<GetProjectResponse, GetProjectError>> GetProjectAsResult(GetProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetProjectError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -226,6 +236,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `GetSourceRepository(GetSourceRepositoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Name`
 - **Returns**: `GetSourceRepositoryResponse`
+- **Result**: `Task<ApiResult<GetSourceRepositoryResponse, GetSourceRepositoryError>> GetSourceRepositoryAsResult(GetSourceRepositoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSourceRepositoryError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -247,6 +258,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `GetSourceRepositoryCloneUrls(GetSourceRepositoryCloneUrlsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `SourceRepositoryName`
 - **Returns**: `GetSourceRepositoryCloneUrlsResponse`
+- **Result**: `Task<ApiResult<GetSourceRepositoryCloneUrlsResponse, GetSourceRepositoryCloneUrlsError>> GetSourceRepositoryCloneUrlsAsResult(GetSourceRepositoryCloneUrlsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSourceRepositoryCloneUrlsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -268,6 +280,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `GetSpace(GetSpaceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Name`
 - **Returns**: `GetSpaceResponse`
+- **Result**: `Task<ApiResult<GetSpaceResponse, GetSpaceError>> GetSpaceAsResult(GetSpaceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSpaceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -289,6 +302,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `GetSubscription(GetSubscriptionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`
 - **Returns**: `GetSubscriptionResponse`
+- **Result**: `Task<ApiResult<GetSubscriptionResponse, GetSubscriptionError>> GetSubscriptionAsResult(GetSubscriptionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSubscriptionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -310,6 +324,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `ListDevEnvironmentSessions2(ListDevEnvironmentSessions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `DevEnvironmentId`
 - **Returns**: `ListDevEnvironmentSessionsResponse`
+- **Result**: `Task<ApiResult<ListDevEnvironmentSessionsResponse, ListDevEnvironmentSessions2Error>> ListDevEnvironmentSessions2AsResult(ListDevEnvironmentSessions2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListDevEnvironmentSessions2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -332,6 +347,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `ListDevEnvironments2(ListDevEnvironments2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`
 - **Returns**: `ListDevEnvironmentsResponse`
+- **Result**: `Task<ApiResult<ListDevEnvironmentsResponse, ListDevEnvironments2Error>> ListDevEnvironments2AsResult(ListDevEnvironments2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListDevEnvironments2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -354,6 +370,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `ListEventLogs(ListEventLogsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`
 - **Returns**: `ListEventLogsResponse`
+- **Result**: `Task<ApiResult<ListEventLogsResponse, ListEventLogsError>> ListEventLogsAsResult(ListEventLogsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListEventLogsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -376,6 +393,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `ListProjects(ListProjectsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`
 - **Returns**: `ListProjectsResponse`
+- **Result**: `Task<ApiResult<ListProjectsResponse, ListProjectsError>> ListProjectsAsResult(ListProjectsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListProjectsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -398,6 +416,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `ListSourceRepositories(ListSourceRepositoriesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`
 - **Returns**: `ListSourceRepositoriesResponse`
+- **Result**: `Task<ApiResult<ListSourceRepositoriesResponse, ListSourceRepositoriesError>> ListSourceRepositoriesAsResult(ListSourceRepositoriesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSourceRepositoriesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -420,6 +439,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `ListSourceRepositoryBranches(ListSourceRepositoryBranchesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `SourceRepositoryName`
 - **Returns**: `ListSourceRepositoryBranchesResponse`
+- **Result**: `Task<ApiResult<ListSourceRepositoryBranchesResponse, ListSourceRepositoryBranchesError>> ListSourceRepositoryBranchesAsResult(ListSourceRepositoryBranchesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSourceRepositoryBranchesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -441,6 +461,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Auth**: `options.Sigv4`
 - **Signature**: `ListSpaces(ListSpacesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ListSpacesResponse`
+- **Result**: `Task<ApiResult<ListSpacesResponse, ListSpacesError>> ListSpacesAsResult(ListSpacesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListSpacesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -463,6 +484,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `StartDevEnvironment(StartDevEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`
 - **Returns**: `StartDevEnvironmentResponse`
+- **Result**: `Task<ApiResult<StartDevEnvironmentResponse, StartDevEnvironmentError>> StartDevEnvironmentAsResult(StartDevEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartDevEnvironmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -485,6 +507,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `StartDevEnvironmentSession2(StartDevEnvironmentSession2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`
 - **Returns**: `StartDevEnvironmentSessionResponse`
+- **Result**: `Task<ApiResult<StartDevEnvironmentSessionResponse, StartDevEnvironmentSession2Error>> StartDevEnvironmentSession2AsResult(StartDevEnvironmentSession2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartDevEnvironmentSession2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -507,6 +530,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `StopDevEnvironment(StopDevEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`
 - **Returns**: `StopDevEnvironmentResponse`
+- **Result**: `Task<ApiResult<StopDevEnvironmentResponse, StopDevEnvironmentError>> StopDevEnvironmentAsResult(StopDevEnvironmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StopDevEnvironmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -528,6 +552,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `StopDevEnvironmentSession2(StopDevEnvironmentSession2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`, `SessionId`
 - **Returns**: `StopDevEnvironmentSessionResponse`
+- **Result**: `Task<ApiResult<StopDevEnvironmentSessionResponse, StopDevEnvironmentSession2Error>> StopDevEnvironmentSession2AsResult(StopDevEnvironmentSession2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StopDevEnvironmentSession2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -549,6 +574,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `UpdateDevEnvironment2(UpdateDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `ProjectName`, `Id`
 - **Returns**: `UpdateDevEnvironmentResponse`
+- **Result**: `Task<ApiResult<UpdateDevEnvironmentResponse, UpdateDevEnvironment2Error>> UpdateDevEnvironment2AsResult(UpdateDevEnvironment2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateDevEnvironment2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -571,6 +597,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `UpdateProject(UpdateProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `SpaceName`, `Name`
 - **Returns**: `UpdateProjectResponse`
+- **Result**: `Task<ApiResult<UpdateProjectResponse, UpdateProjectError>> UpdateProjectAsResult(UpdateProjectRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateProjectError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -593,6 +620,7 @@ Accessor: `client.Spaces` · Source: `src/AmazonCodecatalyst/Api/Spaces.cs` · 2
 - **Signature**: `UpdateSpace(UpdateSpaceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `Name`
 - **Returns**: `UpdateSpaceResponse`
+- **Result**: `Task<ApiResult<UpdateSpaceResponse, UpdateSpaceError>> UpdateSpaceAsResult(UpdateSpaceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateSpaceError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -58,6 +58,36 @@ public sealed class Workflowruns
             cancellationToken);
 
     /// <summary>
+    /// Get Workflow Run
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetWorkflowRunResponse"/> of <see cref="GetWorkflowRunError"/> instance.</returns>
+    /// <remarks>
+    /// Returns information about a specified run of a workflow.
+    /// </remarks>
+    public Task<ApiResult<GetWorkflowRunResponse, GetWorkflowRunError>> GetWorkflowRunAsResult(GetWorkflowRunRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/v1/spaces/{spaceName}/projects/{projectName}/workflowRuns/{id}"),
+            [
+                new TemplateParam("spaceName", request.SpaceName),
+                new TemplateParam("id", request.Id),
+                new TemplateParam("projectName", request.ProjectName),
+            ],
+            [],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetWorkflowRunResponse>(),
+            GetWorkflowRunError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// List Workflow Runs
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -89,6 +119,36 @@ public sealed class Workflowruns
             cancellationToken);
 
     /// <summary>
+    /// List Workflow Runs
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="ListWorkflowRunsResponse"/> of <see cref="ListWorkflowRunsError"/> instance.</returns>
+    /// <remarks>
+    /// Retrieves a list of workflow runs of a specified workflow.
+    /// </remarks>
+    public Task<ApiResult<ListWorkflowRunsResponse, ListWorkflowRunsError>> ListWorkflowRunsAsResult(ListWorkflowRunsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/v1/spaces/{spaceName}/projects/{projectName}/workflowRuns"),
+            [new TemplateParam("spaceName", request.SpaceName), new TemplateParam("projectName", request.ProjectName)],
+            [
+                new Param("workflowId", request.WorkflowId),
+                new Param("nextToken", request.NextToken),
+                new Param("maxResults", request.MaxResults),
+            ],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<ListWorkflowRunsResponse>(),
+            ListWorkflowRunsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Start Workflow Run
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -103,6 +163,32 @@ public sealed class Workflowruns
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/v1/spaces/{spaceName}/projects/{projectName}/workflowRuns"),
+            [new TemplateParam("spaceName", request.SpaceName), new TemplateParam("projectName", request.ProjectName)],
+            [new Param("workflowId", request.WorkflowId)],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Put,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<StartWorkflowRunResponse>(),
+            StartWorkflowRunError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Start Workflow Run
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="StartWorkflowRunResponse"/> of <see cref="StartWorkflowRunError"/> instance.</returns>
+    /// <remarks>
+    /// Begins a run of a specified workflow.
+    /// </remarks>
+    public Task<ApiResult<StartWorkflowRunResponse, StartWorkflowRunError>> StartWorkflowRunAsResult(StartWorkflowRunRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/v1/spaces/{spaceName}/projects/{projectName}/workflowRuns"),
             [new TemplateParam("spaceName", request.SpaceName), new TemplateParam("projectName", request.ProjectName)],
             [new Param("workflowId", request.WorkflowId)],
